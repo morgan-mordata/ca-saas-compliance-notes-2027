@@ -1,0 +1,39 @@
+name: Broken official source link
+description: Report a broken, redirected, or unavailable official government source.
+title: "[Source link]: "
+labels: ["source-link"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form only for an official source-link problem. Do not include personal, customer, business, tax, or confidential information. The maintainer does not provide legal or tax advice.
+  - type: input
+    id: source_id
+    attributes:
+      label: Stable source ID
+      description: For example, CA-TAX-01.
+      placeholder: CA-TAX-01
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: Official government URL
+      description: Provide the exact official government-domain URL.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: checked_date
+    attributes:
+      label: Date checked
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What happens when the link is opened?
+      description: Describe the link problem only; do not request source interpretation.
+    validations:
+      required: true
