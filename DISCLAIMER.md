@@ -17,5 +17,3 @@ To the maximum extent permitted by applicable law, the author(s), contributor(s)
 This project is independent and is not affiliated with, endorsed by, or approved by the State of California, CDTFA, CPPA, OAL, GitHub, or any software vendor.
 
 Official sources are linked for convenience and remain subject to their own terms and legal status. This repository does not claim ownership of third-party material. Verify permissions before reproducing material.
-
-**A disclaimer or open-source license cannot guarantee that a maintainer will never be sued or held liable.**
